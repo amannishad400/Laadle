@@ -1,0 +1,6 @@
+{
+  "name": "LaadleAi",
+  "description": "A sophisticated multi-AI chatbot supporting Laadle Tez (Gemini) and Laadle Smart (Mistral) with a polished interface.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
